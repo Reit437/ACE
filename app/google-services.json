@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "242801009996",
+    "project_id": "ace-app-b5d56",
+    "storage_bucket": "ace-app-b5d56.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:242801009996:android:9e7aa77b5e8ba8b6dd9be9",
+        "android_client_info": {
+          "package_name": "com.ace.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5LWSnkrzgUSaTLSm1gZszhk80OtMtbAg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
